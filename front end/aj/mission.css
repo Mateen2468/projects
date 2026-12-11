@@ -1,0 +1,377 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 25px 64px;
+    margin-top: 85px;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+/* Sub-navigation bar */
+main .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 100px;
+    z-index: 999;
+    background-color: #e4e4e7;
+    height: 60px;
+    width: calc(100% + 50px);
+    margin-left: -25px;
+    margin-right: -25px;
+}
+
+main .nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 36px;
+}
+
+main .nav ul li {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+main .nav ul li a {
+    text-decoration: none;
+    color: #28a0f0;
+    padding-bottom: 4px;
+    transition: color 0.2s ease;
+}
+
+main .nav ul li a:hover {
+    color: #187bcd;
+}
+
+main .nav ul li a.active {
+    color: #e91e8c;
+    border-bottom: 2px solid #e91e8c;
+}
+
+/* Hero Split Banner (.span) */
+.span {
+    width: 100%;
+    max-width: 1120px;
+    margin: 32px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    background-color: #629b50;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.span1 {
+    padding: 44px 40px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.span1 h2 {
+    margin: 0 0 18px 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 4px;
+}
+
+.span1 p {
+    margin: 0 0 22px 0;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: #f4f9f3;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.metric strong {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.metric span {
+    font-size: 0.95rem;
+    color: #e6f2e3;
+}
+
+.learn-more-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.learn-more-btn:hover {
+    background-color: #f3f4f6;
+    transform: translateY(-1px);
+}
+
+.span2 {
+    width: 100%;
+    height: 100%;
+    min-height: 330px;
+    background-color: #d1d5db;
+}
+
+.mission-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Three Pillars Cards (.pillars) */
+.pillars {
+    width: 100%;
+    max-width: 1120px;
+    margin: 36px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.pillar1 {
+    background-color: #ffffff;
+    border: 1.5px solid #9ca3af;
+    border-radius: 10px;
+    padding: 32px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pillar1:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.09);
+}
+
+.pillar-icon {
+    width: 52px;
+    height: 52px;
+    color: #6b7280;
+    margin-bottom: 16px;
+}
+
+.pillar-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.pillar1 h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.pillar1 p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #374151;
+    max-width: 28ch;
+}
+
+/* Our Journey Timeline (.journey) */
+.journey {
+    width: 100%;
+    max-width: 1120px;
+    margin: 56px auto 12px;
+    text-align: center;
+}
+
+.journey h2 {
+    display: inline-block;
+    margin: 0 0 36px 0;
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    color: #111827;
+    border-bottom: 2px solid #111827;
+    padding-bottom: 4px;
+}
+
+.timeline {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: stretch;
+    text-align: left;
+    padding-right: 16px;
+}
+
+.milestone {
+    position: relative;
+    padding: 0 18px 8px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Vertical divider line on the left of each milestone */
+.milestone::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 4px;
+    bottom: 4px;
+    width: 1.5px;
+    background-color: #6b7280;
+}
+
+/* Horizontal colored bar segment connecting each node */
+.milestone::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 56%;
+    height: 2px;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.milestone-header {
+    margin-bottom: 36px;
+}
+
+.milestone .year {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.milestone h4 {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #111827;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.milestone-dot {
+    position: absolute;
+    left: -9px;
+    top: 56%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.milestone p {
+    margin: 24px 0 0 0;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: #1f2937;
+}
+
+/* Milestone Color Accents matching the design */
+.milestone-pink .year { color: #e91e8c; }
+.milestone-pink .milestone-dot,
+.milestone-pink::after { background-color: #e91e8c; }
+
+.milestone-teal .year { color: #16a394; }
+.milestone-teal .milestone-dot,
+.milestone-teal::after { background-color: #16a394; }
+
+.milestone-magenta .year { color: #d91c84; }
+.milestone-magenta .milestone-dot,
+.milestone-magenta::after { background-color: #d91c84; }
+
+.milestone-blue .year { color: #2b7de9; }
+.milestone-blue .milestone-dot,
+.milestone-blue::after { background-color: #2b7de9; }
+
+/* Arrow tip at the end of the 2025 line */
+.timeline-arrow {
+    position: absolute;
+    right: 6px;
+    top: 56%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    color: #2b7de9;
+    z-index: 3;
+}
+
+/* Responsive Adjustments for Tablet and Mobile */
+@media (max-width: 900px) {
+    .span {
+        grid-template-columns: 1fr;
+    }
+
+    .span2 {
+        min-height: 240px;
+    }
+
+    .pillars {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-left: 12px;
+    }
+
+    .milestone::after,
+    .timeline-arrow {
+        display: none;
+    }
+
+    .milestone-header {
+        margin-bottom: 8px;
+    }
+
+    .milestone-dot {
+        top: 10px;
+        transform: none;
+    }
+
+    .milestone p {
+        margin-top: 4px;
+    }
+}
